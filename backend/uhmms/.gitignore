@@ -31,3 +31,4 @@ build/
 
 ### VS Code ###
 .vscode/
+backend/uhmms/src/main/resources/application.yml
